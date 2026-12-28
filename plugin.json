@@ -1,0 +1,7 @@
+{
+	"name": "wein.voice",
+	"version": "0.2.0",
+	"title": "Voice",
+	"description": "On-device English and Hebrew dictation with TinyASR.",
+	"requires": ["pi.transcript"]
+}
