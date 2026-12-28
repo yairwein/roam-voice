@@ -18,6 +18,8 @@ The browser downloads the runtime, voice activity detector and selected pack (EN
 
 Run `node --test test/*.test.ts` with Node 24 or later. `web.tsx` supplies the composer controls, `inline.ts` tracks edits, `local.ts` manages microphone and recognition sessions, and `server.ts` serves the fixed worker and worklet scripts in `scripts.ts`.
 
-## Third-party software
+## License
+
+The original plugin code is available under the [MIT License](LICENSE). Third-party software and models retain their own licenses.
 
 [TinyASR runtime and models](https://github.com/dkaraush/tinyasr/tree/39021c5372df3d311c9968583c60331e03ab097b) (GPL-3.0-or-later) and [Silero VAD](https://github.com/snakers4/silero-vad) (MIT) are downloaded at runtime, not committed here. See the upstream repositories for sources, license terms and attribution.
